@@ -1,0 +1,61 @@
+index.html (estructura principal del sitio)
+
+<!DOCTYPE html> — Indica al navegador que el documento es HTML5.
+
+<html lang="es"> — El idioma del contenido es español.
+
+<head> — Contiene metadatos del sitio (no visibles directamente en pantalla).
+
+<meta charset="UTF-8"> — Soporte para caracteres especiales (acentos, ñ, etc).
+
+<title> — Título que se muestra en la pestaña del navegador.
+
+<meta name="viewport" content="width=device-width, initial-scale=1"> — Hace que el sitio sea adaptable a móviles.
+
+<link href="...bootstrap..."> — Importa Bootstrap, una librería para estilos responsivos.
+
+<link rel="stylesheet" href="style.css"> — Importa los estilos personalizados del sitio.
+
+Cuerpo del sitio (<body>)
+
+<nav class="navbar ..."> — Barra de navegación fija con enlaces a secciones de la misma página.
+
+<section id="inicio"> — Sección de bienvenida con el logo y un mensaje.
+
+<section id="nosotros"> — Explica de qué trata Akary_creaciones.
+
+<section id="servicios"> — Lista y describe los servicios que se ofrecen.
+
+<section id="galeria"> — Contiene tres productos con imágenes y enlaces a redes.
+
+<section id="testimonios"> — Muestra comentarios de clientes satisfechos.
+
+<section id="contacto"> — Provee medios de contacto como email, WhatsApp y redes sociales.
+
+<footer> — Pie de página con derechos de autor.
+
+style.css (estilos personalizados)
+
+@import url(...) — Importa una fuente desde Google Fonts.
+
+:root {} — Define variables de color reutilizables (paleta de colores).
+
+body {} — Define estilos generales del sitio (fondo, fuente oblicua, scroll suave).
+
+h1, h2, h3, .navbar-brand {} — Aplica la fuente manuscrita solo a los títulos y marca.
+
+section { padding: 60px 0; } — Agrega espacio vertical a todas las secciones.
+
+.navbar {} — Estiliza la barra de navegación.
+
+.navbar-brand {} — Estilo del nombre/logo en el navbar (más grande y en negrita).
+
+.nav-link {} — Estilo de los botones del menú.
+
+.bg-light-gray {} — Fondo gris claro para secciones.
+
+.footer {} — Pie de página con fondo oscuro y texto claro.
+
+Imágenes: Se cargan desde la carpeta /img/ local y se muestran con class="img-fluid" para que se adapten al ancho de pantalla.
+
+Enlaces: Los <a href="..."> apuntan a redes sociales, permitiendo que cada producto en la galería esté conectado con sus publicaciones.

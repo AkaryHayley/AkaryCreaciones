@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+:root {
+  --color1: #d8fbff;
+  --color2: #ffffff;
+  --color3: #b0c6f7;
+  --color4: #d7fbff;
+  --color5: #4c3aaa;
+  --color6: #47bfb5;
+}
+
+body {
+  scroll-behavior: smooth;
+  background-color: var(--color1);
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+  font-style: oblique;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Pacifico', cursive;
+}
+
+section {
+  padding: 60px 0;
+}
+
+.navbar {
+  background-color: var(--color5);
+}
+
+.navbar-brand {
+  color: var(--color2) !important;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: var(--color2) !important;
+}
+
+.bg-light-gray {
+  background-color: var(--color4);
+}
+
+.footer {
+  padding: 20px 0;
+  background-color: var(--color5);
+  color: var(--color2);
+  text-align: center;
+}
+
+.img-center{
+  max-width: 100%;
+  height: auto;
+  align: center;
+}
+.container{
+  text-align: center;
+}
+
+.btn{
+  display: block;
+  margin: 0 auto;
+  background :#b6a7ff;
+}
+
+.carousel-item img {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  height: auto;
+}
+
